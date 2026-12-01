@@ -214,6 +214,9 @@
     text-align:center;overflow-y:auto;}
   .screen.hide{display:none;}
 
+  h1 .brandTag{font-size:.54em;letter-spacing:1.5px;font-weight:700;
+    -webkit-text-fill-color:#7dd3fc;color:#7dd3fc;background:none;
+    text-shadow:0 0 14px rgba(56,189,248,.45);opacity:.92;white-space:nowrap;}
   h1{font-size:30px;letter-spacing:6px;font-weight:900;
     background:linear-gradient(180deg,#fff,#7dd3fc);-webkit-background-clip:text;
     background-clip:text;-webkit-text-fill-color:transparent;
@@ -508,7 +511,7 @@
 
 <!-- 首页 -->
 <div class="screen hide" id="homeScreen">
-  <h1>星核幸存者</h1>
+  <h1>星核幸存者<span class="brandTag"> · cuhan</span></h1>
   <div class="sub">STAR CORE SURVIVOR</div>
   <div class="coinBar">💰 <span id="homeCoins">0</span></div>
 
@@ -520,7 +523,6 @@
 
   <button class="btn" id="startBtn">进入战场</button>
   <button class="btn duoBtn" id="duoBtn">👥 双人联机</button>
-  <div class="duoHint">同一块屏幕 · 双人实时同步画面<br>P1 用 W A S D　·　P2 用 ↑ ↓ ← →</div>
   <button class="btn ghost" id="shopBtn">🛒 补给站（商城）</button>
 </div>
 
